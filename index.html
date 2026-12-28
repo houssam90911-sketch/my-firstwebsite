@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+</head>
+<body>
+<title>Houssam Portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Houssam, a student who wants to work as a developer. Shows an introduction, game projects and contact details, switchable between Arabic, French and English.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=JetBrains+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<div id="root" dir="ltr">
+<header><div class="w"><span class="logo">&lt;houssam<b>/</b>&gt;</span>
+<nav><a href="#about" data-t="about"></a><a href="#projects" data-t="projects"></a><a href="#path" data-t="path"></a><a href="#contact" data-t="talk"></a></nav>
+<div class="langs"><button data-l="en">EN</button><button data-l="fr">FR</button><button data-l="ar">العربية</button></div></div></header>
+<main class="w">
+<div class="hero"><div>
+<p class="lead" data-t="hi"></p><h1><span data-t="name"></span></h1>
+<p class="lead" data-t="intro"></p>
+<div class="row"><a class="btn main" href="#projects" data-t="see"></a><a class="btn" href="#contact" data-t="talk"></a></div></div>
+<pre><i>const</i> houssam = {
+  role: <em>"student"</em>,
+  goal: <em>"developer"</em>,
+  speaks: [<em>"ar"</em>, <em>"fr"</em>, <em>"en"</em>],
+  builds: <em>"web games"</em>
+};</pre></div>
+<section id="about"><h2 data-t="about"></h2><p data-t="aboutText"></p></section>
+<section id="projects"><h2 data-t="projects"></h2><div class="grid">
+<article class="card"><div class="vid" data-v="spy"><span>▶ <span data-t="soon"></span></span></div><span class="tag">WEB GAME</span><h3 data-t="g1"></h3><p data-t="g1t"></p></article>
+<article class="card"><div class="vid" data-v="robot"><span>▶ <span data-t="soon"></span></span></div><span class="tag">WEB GAME</span><h3 data-t="g2"></h3><p data-t="g2t"></p></article></div></section>
+<section id="path"><h2 data-t="path"></h2><ol>
+<li><h3 data-t="s1"></h3><p data-t="s1t"></p></li>
+<li><h3 data-t="s2"></h3><p data-t="s2t"></p></li>
+<li><h3 data-t="s3"></h3><p data-t="s3t"></p></li></ol></section>
+<section id="contact"><h2 data-t="talk"></h2><div class="card"><p data-t="contactText"></p><div id="links"></div></div></section>
+<footer>© 2026 Houssam</footer>
+</main></div>
+<script src="script.js"></script>
+</body>
+</html>
